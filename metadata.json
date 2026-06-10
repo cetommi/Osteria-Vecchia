@@ -1,0 +1,6 @@
+{
+  "name": "Osteria Vecchia Del Quinto",
+  "description": "Sito ufficiale dell'Osteria Vecchia Del Quinto a Cremona. Tradizione culinaria cremonense, pasta fresca fatta in casa e calda ospitalità.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
